@@ -1,0 +1,1068 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Qurratul Ain Damia | Software Engineer & SQA Portfolio</title>
+  <meta name="description" content="Portfolio of Qurratul Ain Damia Binti Muhamad Amran - Software Engineering Graduate, SQA Specialist, Full-Stack Developer & Machine Learning Researcher.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Floating Navigation -->
+  <header class="navbar-wrapper">
+    <nav class="navbar glass">
+      <a href="#hero" class="nav-brand">
+        <span class="brand-code">&lt;QD /&gt;</span>
+        <span class="brand-name">Qurratul Ain Damia</span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#hero" class="nav-item active"><i class="fa-solid fa-house"></i> Home</a></li>
+        <li><a href="#about" class="nav-item"><i class="fa-solid fa-user"></i> About Myself</a></li>
+        <li><a href="#skills" class="nav-item"><i class="fa-solid fa-brain"></i> What I Learned</a></li>
+        <li><a href="#experience" class="nav-item"><i class="fa-solid fa-briefcase"></i> Experience</a></li>
+        <li><a href="#projects" class="nav-item"><i class="fa-solid fa-diagram-project"></i> Projects</a></li>
+        <li><a href="#resume-section" class="nav-item"><i class="fa-solid fa-file-lines"></i> Resume Space</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button id="themeToggle" class="icon-btn" aria-label="Toggle Dark/Light Mode" title="Toggle Theme">
+          <i class="fa-solid fa-moon"></i>
+        </button>
+        <button id="openResumeBtn" class="btn btn-primary btn-sm">
+          <i class="fa-solid fa-file-pdf"></i> View Resume
+        </button>
+        <button id="mobileMenuBtn" class="mobile-toggle" aria-label="Toggle Menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="badge-pill">
+            <span class="pulse-dot"></span> Open for Software Engineering & QA Roles
+          </div>
+          <h1 class="hero-title">
+            Hi, I'm <span class="gradient-text">Qurratul Ain Damia</span>
+          </h1>
+          <p class="hero-subtitle">
+            Bachelor of Computer Science (Software Engineering) (Hons) graduate from <strong>UMPSA</strong>. Experienced in <strong>Software Quality Assurance (Jira)</strong>, <strong>Full-Stack Web Development</strong>, and <strong>Machine Learning Research</strong>.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="#about" class="btn btn-primary btn-lg">
+              <i class="fa-solid fa-user-astronaut"></i> About Myself
+            </a>
+            <button class="btn btn-glass btn-lg" onclick="openResumeModal()">
+              <i class="fa-solid fa-file-arrow-down"></i> Open Resume Space
+            </button>
+            <a href="#skills" class="btn btn-outline btn-lg">
+              <i class="fa-solid fa-lightbulb"></i> What I Learned
+            </a>
+          </div>
+
+          <div class="quick-contact-pills">
+            <a href="mailto:qrratulaindmia@gmail.com" class="pill-link">
+              <i class="fa-solid fa-envelope"></i> qrratulaindmia@gmail.com
+            </a>
+            <a href="tel:+60125279500" class="pill-link">
+              <i class="fa-solid fa-phone"></i> +6012-5279500
+            </a>
+            <span class="pill-link static">
+              <i class="fa-solid fa-location-dot"></i> Nilai, Negeri Sembilan
+            </span>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="avatar-card glass hover-glow">
+            <div class="avatar-wrapper">
+              <img src="assets/avatar.jpg" alt="Qurratul Ain Damia Avatar" class="avatar-img">
+            </div>
+            <div class="avatar-info">
+              <h3>Qurratul Ain Damia Binti Muhamad Amran</h3>
+              <p class="role-tag">Software Engineer & QA Specialist</p>
+              <div class="academic-stats">
+                <div class="stat-box">
+                  <span class="stat-val">3.14</span>
+                  <span class="stat-lbl">Degree CGPA</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-box">
+                  <span class="stat-val">3.34</span>
+                  <span class="stat-lbl">Diploma CGPA</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Space Switcher Bar -->
+    <section class="space-bar-section">
+      <div class="container">
+        <div class="space-switcher glass">
+          <div class="switcher-info">
+            <i class="fa-solid fa-sliders"></i>
+            <span>Quick Navigation Space:</span>
+          </div>
+          <div class="switcher-buttons">
+            <button class="space-btn active" onclick="switchSpace('about')">
+              <i class="fa-solid fa-user"></i> About Myself
+            </button>
+            <button class="space-btn" onclick="switchSpace('skills')">
+              <i class="fa-solid fa-brain"></i> What I Learned
+            </button>
+            <button class="space-btn" onclick="switchSpace('resume')">
+              <i class="fa-solid fa-file-lines"></i> Interactive Resume Space
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Myself Section -->
+    <section id="about" class="section-padding">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-eyebrow"><i class="fa-solid fa-user-circle"></i> Personal Profile</span>
+          <h2 class="section-title">About Myself</h2>
+          <p class="section-desc">Passionate about engineering reliable digital solutions with high quality assurance standards and user-centered design.</p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-card main-bio glass">
+            <div class="bio-header">
+              <i class="fa-solid fa-quote-left quote-icon"></i>
+              <h3>Hello, I'm Qurratul Ain Damia</h3>
+            </div>
+            <p>
+              I am a fresh graduate holding a <strong>Bachelor of Computer Science (Software Engineering) with Honours</strong> from <strong>Universiti Malaysia Pahang Al-Sultan Abdullah (UMPSA)</strong>. 
+            </p>
+            <p>
+              During my 24-week industrial training placement at <strong>ENTOMO DIGITAL SDN BHD</strong>, I contributed to government-linked digital health systems by creating and executing test suites, conducting manual (functional, regression, UAT) and Selenium automated testing, tracking defects in Jira, and actively participating in Agile Scrum delivery.
+            </p>
+            <p>
+              My expertise spans <strong>Full-Stack Development (React, Node.js, SQL, C, Java)</strong>, <strong>Object-Oriented Programming (OOP)</strong>, and <strong>Machine Learning</strong>. For my Final Year Project, I conducted research and built predictive models in Weka (Random Forest, REPTree) to detect banking scam awareness among government employees.
+            </p>
+
+            <div class="bio-highlights-grid">
+              <div class="mini-highlight">
+                <i class="fa-solid fa-shield-halved text-accent"></i>
+                <div>
+                  <h4>Quality First Mindset</h4>
+                  <p>Comprehensive test plan design, defect verification, and Selenium UI automation.</p>
+                </div>
+              </div>
+              <div class="mini-highlight">
+                <i class="fa-solid fa-code text-accent"></i>
+                <div>
+                  <h4>Full-Stack Foundation</h4>
+                  <p>Structured OOP, JavaScript, React, Node.js, RESTful APIs, and relational databases.</p>
+                </div>
+              </div>
+              <div class="mini-highlight">
+                <i class="fa-solid fa-chart-pie text-accent"></i>
+                <div>
+                  <h4>Analytical Research</h4>
+                  <p>Machine learning classification models in Weka for cyber awareness assessment.</p>
+                </div>
+              </div>
+              <div class="mini-highlight">
+                <i class="fa-solid fa-palette text-accent"></i>
+                <div>
+                  <h4>Creative Visual Design</h4>
+                  <p>Experience in Figma UI/UX validation, digital marketing, and visual content production.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Education Timeline Card -->
+          <div class="about-card education-card glass">
+            <h3 class="card-title-icon"><i class="fa-solid fa-graduation-cap"></i> Education Journey</h3>
+            
+            <div class="timeline">
+              <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                  <div class="timeline-header">
+                    <h4>Bachelor of Computer Science (Software Engineering) with Honours</h4>
+                    <span class="timeline-date">2023 - Present</span>
+                  </div>
+                  <p class="institution">Universiti Malaysia Pahang Al-Sultan Abdullah (UMPSA)</p>
+                  <div class="cgpa-badge"><i class="fa-solid fa-star"></i> CGPA: 3.14</div>
+                  <span class="award-tag"><i class="fa-solid fa-trophy"></i> Dean's List Award (2026)</span>
+                </div>
+              </div>
+
+              <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                  <div class="timeline-header">
+                    <h4>Diploma in Computer Science</h4>
+                    <span class="timeline-date">2021 - 2023</span>
+                  </div>
+                  <p class="institution">Universiti Malaysia Pahang Al-Sultan Abdullah (UMPSA)</p>
+                  <div class="cgpa-badge"><i class="fa-solid fa-star"></i> CGPA: 3.34</div>
+                  <span class="award-tag"><i class="fa-solid fa-trophy"></i> Dean's List Award (2021–2022)</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- What I Learned / Skills Matrix Section -->
+    <section id="skills" class="section-padding bg-alt">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-eyebrow"><i class="fa-solid fa-lightbulb"></i> Knowledge Showcase</span>
+          <h2 class="section-title">What I Learned</h2>
+          <p class="section-desc">Key competencies, tools, and engineering principles I have mastered throughout my academic & industry experience.</p>
+        </div>
+
+        <!-- Filter Controls -->
+        <div class="filter-bar">
+          <button class="filter-btn active" data-filter="all">All Skills</button>
+          <button class="filter-btn" data-filter="testing">SQA & Testing</button>
+          <button class="filter-btn" data-filter="programming">Programming & Web</button>
+          <button class="filter-btn" data-filter="database">Databases & Concepts</button>
+          <button class="filter-btn" data-filter="ml">Machine Learning</button>
+          <button class="filter-btn" data-filter="design">Design & Tools</button>
+        </div>
+
+        <div class="skills-grid">
+
+          <!-- Card 1: Software Quality Assurance -->
+          <div class="skill-card glass" data-category="testing">
+            <div class="skill-header">
+              <div class="skill-icon-box testing"><i class="fa-solid fa-vial-circle-check"></i></div>
+              <div>
+                <h3>Software Quality Assurance (SQA)</h3>
+                <span class="skill-level">Industry Experience (24 Weeks)</span>
+              </div>
+            </div>
+            <p class="skill-desc">
+              Learned manual and automated testing workflows for web and mobile digital health platforms.
+            </p>
+            <div class="learned-points">
+              <h4><i class="fa-solid fa-circle-check"></i> What I Learned & Applied:</h4>
+              <ul>
+                <li>Designed test cases, scenarios, and test summary execution reports.</li>
+                <li>Conducted Functional, Regression, Sanity, and User Acceptance Testing (UAT).</li>
+                <li>Automated regression tests using <strong>Selenium</strong> for Health Screening modules.</li>
+                <li>Defect reporting, tracking, and verification in <strong>Jira</strong>.</li>
+              </ul>
+            </div>
+            <div class="tech-chips">
+              <span>Selenium</span>
+              <span>Jira</span>
+              <span>UAT</span>
+              <span>Regression Testing</span>
+              <span>Figma Verification</span>
+            </div>
+          </div>
+
+          <!-- Card 2: Programming & Web Development -->
+          <div class="skill-card glass" data-category="programming">
+            <div class="skill-header">
+              <div class="skill-icon-box programming"><i class="fa-solid fa-code"></i></div>
+              <div>
+                <h3>Programming & Web Development</h3>
+                <span class="skill-level">Full-Stack Foundation</span>
+              </div>
+            </div>
+            <p class="skill-desc">
+              Acquired strong coding fundamentals, web architecture, and clean code practices.
+            </p>
+            <div class="learned-points">
+              <h4><i class="fa-solid fa-circle-check"></i> What I Learned & Applied:</h4>
+              <ul>
+                <li>Core programming logic in <strong>C, Java</strong>, and <strong>JavaScript</strong>.</li>
+                <li>Responsive UI creation using <strong>HTML5, CSS3</strong>, and modern <strong>React</strong>.</li>
+                <li>Backend RESTful API creation using <strong>Node.js</strong> and <strong>Laravel</strong> framework.</li>
+                <li>Version control workflows using <strong>Git & GitHub</strong>.</li>
+              </ul>
+            </div>
+            <div class="tech-chips">
+              <span>React</span>
+              <span>Node.js</span>
+              <span>JavaScript</span>
+              <span>Java</span>
+              <span>C</span>
+              <span>Laravel</span>
+              <span>Git/GitHub</span>
+            </div>
+          </div>
+
+          <!-- Card 3: Databases & Software Concepts -->
+          <div class="skill-card glass" data-category="database">
+            <div class="skill-header">
+              <div class="skill-icon-box database"><i class="fa-solid fa-database"></i></div>
+              <div>
+                <h3>Databases & Software Concepts</h3>
+                <span class="skill-level">Core Engineering</span>
+              </div>
+            </div>
+            <p class="skill-desc">
+              Mastered relational data structures and software architectural principles.
+            </p>
+            <div class="learned-points">
+              <h4><i class="fa-solid fa-circle-check"></i> What I Learned & Applied:</h4>
+              <ul>
+                <li>Relational database querying and management in <strong>MySQL, SQLite, SQL</strong>.</li>
+                <li>Object-Oriented Programming (OOP) principles (Encapsulation, Polymorphism, Abstraction).</li>
+                <li>Data structures, algorithms, REST API integration, and basic unit testing.</li>
+              </ul>
+            </div>
+            <div class="tech-chips">
+              <span>SQL</span>
+              <span>MySQL</span>
+              <span>SQLite</span>
+              <span>OOP</span>
+              <span>REST APIs</span>
+              <span>Unit Testing</span>
+            </div>
+          </div>
+
+          <!-- Card 4: Machine Learning & Classification -->
+          <div class="skill-card glass" data-category="ml">
+            <div class="skill-header">
+              <div class="skill-icon-box ml"><i class="fa-solid fa-diagram-project"></i></div>
+              <div>
+                <h3>Machine Learning & Data Research</h3>
+                <span class="skill-level">Final Year Project Focus</span>
+              </div>
+            </div>
+            <p class="skill-desc">
+              Applied empirical machine learning classification techniques to real-world survey datasets.
+            </p>
+            <div class="learned-points">
+              <h4><i class="fa-solid fa-circle-check"></i> What I Learned & Applied:</h4>
+              <ul>
+                <li>Conducted research on banking scam awareness among public sector employees.</li>
+                <li>Model training and performance evaluation using <strong>Weka Tools</strong>.</li>
+                <li>Applied classification models: <strong>Random Tree, Random Forest, REPTree</strong>.</li>
+                <li>Evaluated predictive accuracy, confusion matrices, and key awareness drivers.</li>
+              </ul>
+            </div>
+            <div class="tech-chips">
+              <span>Weka Tools</span>
+              <span>Random Forest</span>
+              <span>Random Tree</span>
+              <span>REPTree</span>
+              <span>Data Analytics</span>
+            </div>
+          </div>
+
+          <!-- Card 5: Design & Digital Marketing -->
+          <div class="skill-card glass" data-category="design">
+            <div class="skill-header">
+              <div class="skill-icon-box design"><i class="fa-solid fa-pen-ruler"></i></div>
+              <div>
+                <h3>UI/UX Design & Digital Marketing</h3>
+                <span class="skill-level">Creative & Communication</span>
+              </div>
+            </div>
+            <p class="skill-desc">
+              Blended technical software skills with visually engaging design and user analysis.
+            </p>
+            <div class="learned-points">
+              <h4><i class="fa-solid fa-circle-check"></i> What I Learned & Applied:</h4>
+              <ul>
+                <li>Created vector graphics, social media assets, posters, and promotional materials in <strong>Figma & Canva</strong>.</li>
+                <li>Validated application behavior against Figma UI/UX design specs.</li>
+                <li>Analyzed digital campaign performance using <strong>Google Analytics</strong> KPIs.</li>
+              </ul>
+            </div>
+            <div class="tech-chips">
+              <span>Figma</span>
+              <span>Canva</span>
+              <span>Google Analytics</span>
+              <span>UI/UX Validation</span>
+              <span>Digital Marketing</span>
+            </div>
+          </div>
+
+          <!-- Card 6: Agile & Soft Skills -->
+          <div class="skill-card glass" data-category="testing">
+            <div class="skill-header">
+              <div class="skill-icon-box agile"><i class="fa-solid fa-users-gear"></i></div>
+              <div>
+                <h3>Agile Delivery & Interpersonal Skills</h3>
+                <span class="skill-level">Professional Practice</span>
+              </div>
+            </div>
+            <p class="skill-desc">
+              Active participant in collaborative cross-functional team environments.
+            </p>
+            <div class="learned-points">
+              <h4><i class="fa-solid fa-circle-check"></i> What I Learned & Applied:</h4>
+              <ul>
+                <li>Participated in Agile Scrum ceremonies: daily stand-ups, sprint planning, and walkthroughs.</li>
+                <li>Worked with developers, business analysts, and QA leads for requirement validation.</li>
+                <li>Post-release production support and issue monitoring to ensure minimal business impact.</li>
+              </ul>
+            </div>
+            <div class="tech-chips">
+              <span>Agile/Scrum</span>
+              <span>Daily Stand-ups</span>
+              <span>Team Collaboration</span>
+              <span>Time Management</span>
+              <span>Adaptability</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Work Experience Section -->
+    <section id="experience" class="section-padding">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-eyebrow"><i class="fa-solid fa-briefcase"></i> Work History</span>
+          <h2 class="section-title">Work Experience</h2>
+          <p class="section-desc">Practical industry placements and customer-facing roles that built my technical and professional capabilities.</p>
+        </div>
+
+        <div class="experience-list">
+
+          <!-- Role 1: ENTOMO DIGITAL -->
+          <div class="exp-card glass hover-glow">
+            <div class="exp-header">
+              <div>
+                <span class="exp-badge">24-Week Industrial Placement</span>
+                <h3 class="exp-role">Software Quality Assurance Intern</h3>
+                <h4 class="exp-company"><i class="fa-solid fa-building"></i> ENTOMO DIGITAL SDN BHD</h4>
+              </div>
+              <span class="exp-period"><i class="fa-regular fa-calendar-check"></i> March - August 2026</span>
+            </div>
+
+            <p class="exp-summary">
+              Contributed to software testing, technical documentation, and Agile/Scrum-based delivery on government-linked digital health systems.
+            </p>
+
+            <ul class="exp-bullets">
+              <li>Performed manual testing for web and mobile applications, including functional, regression, sanity, and UAT testing.</li>
+              <li>Created and executed comprehensive test cases, test scenarios, and test reports to ensure software quality.</li>
+              <li>Reported, tracked, and verified software defects using <strong>Jira</strong>, ensuring issues were resolved before release.</li>
+              <li>Worked closely with developers, business analysts, and QA team members to validate system requirements and software functionality.</li>
+              <li>Supported UI/UX validation by comparing application behavior against design specifications using <strong>Figma</strong>.</li>
+              <li>Assisted in <strong>Selenium</strong> automation testing for the Health Screening module to improve testing efficiency.</li>
+              <li>Participated in Agile Scrum ceremonies including daily stand-ups, sprint planning, and sprint walkthroughs.</li>
+              <li>Provided post-release production support, monitoring client-reported issues, and ensuring prompt resolution.</li>
+            </ul>
+
+            <div class="exp-tech">
+              <span>Selenium</span>
+              <span>Jira</span>
+              <span>Figma</span>
+              <span>UAT</span>
+              <span>Regression Testing</span>
+              <span>Agile Scrum</span>
+              <span>Digital Health Systems</span>
+            </div>
+          </div>
+
+          <!-- Role 2: ITHINKTECH -->
+          <div class="exp-card glass hover-glow">
+            <div class="exp-header">
+              <div>
+                <span class="exp-badge secondary">Design & Analytics Internship</span>
+                <h3 class="exp-role">Digital Marketing & Graphic Designer Intern</h3>
+                <h4 class="exp-company"><i class="fa-solid fa-building"></i> ITHINKTECH SDN BHD</h4>
+              </div>
+              <span class="exp-period"><i class="fa-regular fa-calendar-check"></i> March - August 2023</span>
+            </div>
+
+            <ul class="exp-bullets">
+              <li>Developed and executed digital marketing campaigns across social media, email, and web platforms to drive brand growth.</li>
+              <li>Analyzed and reported on key performance indicators (KPIs) using <strong>Google Analytics</strong> and social media insights.</li>
+              <li>Designed and produced high-impact digital and print posters, brochures, and promotional materials aligned with brand identity.</li>
+              <li>Conceptualized and executed creative visual assets for social media platforms, enhancing audience engagement.</li>
+            </ul>
+
+            <div class="exp-tech">
+              <span>Google Analytics</span>
+              <span>Figma</span>
+              <span>Canva</span>
+              <span>Digital Marketing</span>
+              <span>Brand Identity</span>
+            </div>
+          </div>
+
+          <!-- Role 3: Part Time Roles -->
+          <div class="exp-card glass">
+            <div class="exp-header">
+              <div>
+                <span class="exp-badge tertiary">Part-Time Work Experience</span>
+                <h3 class="exp-role">Food Service Worker & Customer Operations</h3>
+                <h4 class="exp-company"><i class="fa-solid fa-building"></i> AEON DELIGHT (MALAYSIA) SDN BHD & MCDONALD</h4>
+              </div>
+              <span class="exp-period"><i class="fa-regular fa-calendar-check"></i> 2020 & 2024</span>
+            </div>
+            <p class="exp-summary">
+              Demonstrated strong work ethic, adaptability, cash handling precision, and friendly customer service in fast-paced retail & dining environments.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Showcase Section -->
+    <section id="projects" class="section-padding bg-alt">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-eyebrow"><i class="fa-solid fa-diagram-project"></i> Key Achievements</span>
+          <h2 class="section-title">Featured Final Year Project</h2>
+          <p class="section-desc">BCC3024 Undergraduate Project II — Faculty of Computing, UMPSA</p>
+        </div>
+
+        <div class="project-featured glass hover-glow">
+          <div class="project-image-box poster-box">
+            <img src="assets/fy_poster.png" alt="BCC3024 Final Year Project Poster" class="project-img poster-thumbnail" onclick="openPosterLightbox()">
+            <div class="poster-zoom-overlay" onclick="openPosterLightbox()">
+              <i class="fa-solid fa-magnifying-glass-plus"></i> View Full Poster
+            </div>
+            <div class="project-tag"><i class="fa-solid fa-graduation-cap"></i> FYP Poster II</div>
+          </div>
+
+          <div class="project-details">
+            <span class="project-sub">Bachelor of Computer Science (Software Engineering) (Hons)</span>
+            <h3 class="project-title">PREDICTING BANKING SCAM AWARENESS AMONG GOVERNMENT EMPLOYEES USING CLASSIFICATION TECHNIQUES</h3>
+
+            <div class="meta-row">
+              <span><i class="fa-solid fa-user-check text-accent"></i> <strong>Supervisor:</strong> Ts. Dr. Nabilah Filzah Binti Mohd Radzuan</span>
+              <span><i class="fa-solid fa-users text-accent"></i> <strong>Sample:</strong> 400 Employees (10 Agencies)</span>
+            </div>
+
+            <p class="project-text">
+              Conducted research on public sector cybersecurity awareness regarding financial banking scams. Applied machine learning classification algorithms in <strong>WEKA Tools</strong> to evaluate predictive accuracy and identify key influencing factors for targeted awareness campaigns.
+            </p>
+
+            <div class="project-highlights-list">
+              <div class="item"><i class="fa-solid fa-trophy text-gold"></i> <strong>Optimal Model:</strong> <strong>Random Forest</strong> achieved the highest accuracy with the lowest Mean Absolute Error (<strong>0.0342</strong>).</div>
+              <div class="item"><i class="fa-solid fa-chart-line text-accent"></i> <strong>Classifiers Evaluated:</strong> Random Forest, Random Tree, and REPTree algorithms.</div>
+              <div class="item"><i class="fa-solid fa-layer-group text-accent"></i> <strong>Pipeline:</strong> Survey (MS Forms) &rarr; Cleaning (Power Query) &rarr; Data Mining (WEKA) &rarr; Dashboard (Looker Studio).</div>
+            </div>
+
+            <div class="project-tech">
+              <span>WEKA Tools</span>
+              <span>Random Forest</span>
+              <span>Random Tree</span>
+              <span>REPTree</span>
+              <span>Looker Studio</span>
+              <span>Excel Power Query</span>
+              <span>Data Mining</span>
+            </div>
+
+            <div class="project-actions">
+              <button class="btn btn-primary" onclick="openProjectModal()">
+                <i class="fa-solid fa-chart-pie"></i> View Research & Model Metrics
+              </button>
+              <button class="btn btn-glass" onclick="openPosterLightbox()">
+                <i class="fa-solid fa-image"></i> View Academic Poster
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Extra Activities & Certifications -->
+        <div class="extra-grid margin-top-lg">
+          
+          <div class="extra-card glass">
+            <h3><i class="fa-solid fa-ribbon text-accent"></i> Certifications & Honors</h3>
+            <ul class="icon-list">
+              <li>
+                <i class="fa-solid fa-award text-gold"></i>
+                <div>
+                  <strong>Dean's List Award (2026)</strong>
+                  <p>Universiti Malaysia Pahang Al-Sultan Abdullah</p>
+                </div>
+              </li>
+              <li>
+                <i class="fa-solid fa-award text-gold"></i>
+                <div>
+                  <strong>Dean's List Award (2021-2022)</strong>
+                  <p>Universiti Malaysia Pahang Al-Sultan Abdullah</p>
+                </div>
+              </li>
+              <li>
+                <i class="fa-solid fa-certificate text-accent"></i>
+                <div>
+                  <strong>Cisco Networking Academy</strong>
+                  <p>Certificate of Course Completion</p>
+                </div>
+              </li>
+              <li>
+                <i class="fa-solid fa-certificate text-accent"></i>
+                <div>
+                  <strong>Integrated Business Processing Using SAP</strong>
+                  <p>Certificate of Course Completion</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <div class="extra-card glass">
+            <h3><i class="fa-solid fa-users text-accent"></i> Extracurricular Leadership</h3>
+            <ul class="icon-list">
+              <li>
+                <i class="fa-solid fa-shield-cat text-accent"></i>
+                <div>
+                  <strong>PETAKOM Club Member & AGM 2025</strong>
+                  <p>Persatuan Mahasiswa Teknologi Komputer</p>
+                </div>
+              </li>
+              <li>
+                <i class="fa-solid fa-mobile-screen-button text-accent"></i>
+                <div>
+                  <strong>AJK Promosi - UMPSA x HUAWEI AppGallery 2025</strong>
+                  <p>Mobile App Competition Promotional Committee</p>
+                </div>
+              </li>
+              <li>
+                <i class="fa-solid fa-laptop-code text-accent"></i>
+                <div>
+                  <strong>HackathonX 2024 Participant</strong>
+                  <p>Faculty of Computing Hackathon Event</p>
+                </div>
+              </li>
+              <li>
+                <i class="fa-solid fa-bullhorn text-accent"></i>
+                <div>
+                  <strong>Multimedia Committee - Minggu Cakna Jenayah Siber 2024</strong>
+                  <p>Cyber Crime Awareness Campaign & GET-IT Carnival</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Dedicated Resume Space Section -->
+    <section id="resume-section" class="section-padding">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-eyebrow"><i class="fa-solid fa-file-pdf"></i> Curriculum Vitae</span>
+          <h2 class="section-title">Interactive Resume Space</h2>
+          <p class="section-desc">View, interact with, or print my complete professional resume embedded directly on this platform.</p>
+        </div>
+
+        <div class="resume-space-card glass">
+          <div class="resume-controls">
+            <div class="resume-tabs">
+              <button class="res-tab-btn active" id="tabBioBtn" onclick="toggleResumeTab('document')">
+                <i class="fa-solid fa-file-text"></i> Interactive Structured Resume
+              </button>
+              <button class="res-tab-btn" id="tabSummaryBtn" onclick="toggleResumeTab('quick')">
+                <i class="fa-solid fa-list-check"></i> Executive Overview
+              </button>
+            </div>
+
+            <div class="resume-actions">
+              <button class="btn btn-primary btn-sm" onclick="window.print()">
+                <i class="fa-solid fa-print"></i> Print / Save PDF
+              </button>
+              <button class="btn btn-outline btn-sm" onclick="openResumeModal()">
+                <i class="fa-solid fa-expand"></i> Pop-out Full Screen
+              </button>
+            </div>
+          </div>
+
+          <!-- Structured Resume View -->
+          <div id="resumeDocumentView" class="resume-document-box">
+            <div class="res-paper">
+              <header class="res-header">
+                <img src="assets/avatar.jpg" alt="Qurratul Ain Damia Photo" class="res-header-photo">
+                <div class="res-header-info">
+                  <h1 class="res-name">QURRATUL AIN DAMIA BINTI MUHAMAD AMRAN</h1>
+                  <p class="res-contact-line">
+                    +6012-5279500 | <a href="mailto:qrratulaindmia@gmail.com">qrratulaindmia@gmail.com</a> | Nilai, Negeri Sembilan
+                  </p>
+                  <div class="res-degree-tag">
+                    BACHELOR OF COMPUTER SCIENCE (SOFTWARE ENGINEERING) (HONS)
+                  </div>
+                </div>
+              </header>
+
+              <hr class="res-divider">
+
+              <!-- Summary -->
+              <section class="res-sec">
+                <h2 class="res-sec-title">SUMMARY</h2>
+                <p>
+                  Fresh graduate in Computer Science (Software Engineering) with hands-on industry experience from a 24-week industrial training placement, where I contributed to software testing, technical documentation, and Agile/Scrum-based delivery on government-linked digital health systems. Strong foundation in full-stack development (React, Node.js, SQL), C, Java, and OOP concepts. Looking to bring strong analytical thinking and coding proficiency to a Software Engineering role.
+                </p>
+              </section>
+
+              <!-- Education -->
+              <section class="res-sec">
+                <h2 class="res-sec-title">EDUCATION</h2>
+                <div class="res-block">
+                  <div class="res-block-header">
+                    <strong>Bachelor of Computer Science (Software Engineering) with Honours</strong>
+                    <span>2023 - Present</span>
+                  </div>
+                  <p class="res-sub">Universiti Malaysia Pahang Al-Sultan Abdullah (UMPSA)</p>
+                  <p class="res-bullet">• CGPA: 3.14</p>
+                </div>
+
+                <div class="res-block margin-top-sm">
+                  <div class="res-block-header">
+                    <strong>Diploma in Computer Science</strong>
+                    <span>2021 - 2023</span>
+                  </div>
+                  <p class="res-sub">Universiti Malaysia Pahang Al-Sultan Abdullah (UMPSA)</p>
+                  <p class="res-bullet">• CGPA: 3.34</p>
+                </div>
+              </section>
+
+              <!-- Work Experience -->
+              <section class="res-sec">
+                <h2 class="res-sec-title">WORK EXPERIENCE</h2>
+                <div class="res-block">
+                  <div class="res-block-header">
+                    <strong>Internship - Software Quality Assurance Intern</strong>
+                    <span>March - August 2026</span>
+                  </div>
+                  <p class="res-sub">ENTOMO DIGITAL SDN BHD</p>
+                  <ul class="res-list">
+                    <li>Performed manual testing for web and mobile applications, including functional, regression, sanity, and UAT testing.</li>
+                    <li>Created and executed test cases, test scenarios, and test reports to ensure software quality.</li>
+                    <li>Reported, tracked, and verified software defects using Jira, ensuring issues were resolved before release.</li>
+                    <li>Worked closely with developers, business analysts, and QA team members to validate system requirements and software functionality.</li>
+                    <li>Supported UI/UX validation by comparing application behaviour against design specifications using Figma.</li>
+                    <li>Assisted in Selenium automation testing for the Health Screening module to improve testing efficiency.</li>
+                    <li>Participated in Agile Scrum ceremonies including daily stand-ups, sprint planning, and sprint walkthroughs, contributing to timely sprint execution and collaborative delivery.</li>
+                    <li>Provided post-release production support, monitoring client-reported issues, and ensuring prompt resolution to minimize business impact.</li>
+                  </ul>
+                </div>
+
+                <div class="res-block margin-top-md">
+                  <div class="res-block-header">
+                    <strong>Internship - Digital Marketing & Graphic Designer</strong>
+                    <span>March - August 2023</span>
+                  </div>
+                  <p class="res-sub">ITHINKTECH SDN BHD</p>
+                  <ul class="res-list">
+                    <li>Develop and execute comprehensive digital marketing campaigns across social media, email, and web platforms to drive brand growth.</li>
+                    <li>Analyze and report on key performance indicators (KPIs) using Google Analytics and social media insights to refine marketing strategies.</li>
+                    <li>Design and produce high-impact digital and print posters, brochures, and promotional materials that align with the company’s brand identity.</li>
+                    <li>Conceptualize and execute creative visual assets for social media platforms, enhancing audience engagement and brand awareness.</li>
+                  </ul>
+                </div>
+
+                <div class="res-block margin-top-md">
+                  <div class="res-block-header">
+                    <strong>Part-Time - Food Service Worker</strong>
+                    <span>July - September 2024</span>
+                  </div>
+                  <p class="res-sub">AEON DELIGHT (MALAYSIA) SDN BHD</p>
+                </div>
+
+                <div class="res-block margin-top-sm">
+                  <div class="res-block-header">
+                    <strong>Part-Time - Food Server</strong>
+                    <span>May - July 2020</span>
+                  </div>
+                  <p class="res-sub">MCDONALD</p>
+                </div>
+              </section>
+
+              <!-- Projects -->
+              <section class="res-sec">
+                <h2 class="res-sec-title">PROJECTS</h2>
+                <div class="res-block">
+                  <strong>Final Year Project (Bachelor of Computer Science Software Engineering)</strong>
+                  <p class="res-sub">Project Title: Predicting Banking Scam Awareness Among Government Employees Using Classification Techniques</p>
+                  <ul class="res-list">
+                    <li>Conducted research on government employees awareness of banking scam by analyzing survey data.</li>
+                    <li>Applied machine learning classification models in Weka Tools (Random Tree, Random Forest, REPTree) to evaluate predictive accuracy.</li>
+                    <li>Identified the most effective models for predicting awareness levels, providing insights into key influencing factors.</li>
+                    <li>Findings could support early detection strategies and guide the design of targeted awareness campaigns.</li>
+                  </ul>
+                </div>
+              </section>
+
+              <!-- Skills -->
+              <section class="res-sec">
+                <h2 class="res-sec-title">SKILLS</h2>
+                <div class="res-skills-grid">
+                  <p><strong>Programming:</strong> C, Java, JavaScript</p>
+                  <p><strong>Web Development:</strong> HTML, CSS, React, Node.js</p>
+                  <p><strong>Databases:</strong> SQL, MySQL, SQLite</p>
+                  <p><strong>Framework & Tools:</strong> Laravel, Git, GitHub, Visual Studio Code</p>
+                  <p><strong>Concepts:</strong> OOP, data structures, algorithms, REST APIs, unit testing</p>
+                  <p><strong>Design & Multimedia:</strong> Figma, Canva</p>
+                  <p><strong>Microsoft Productivity:</strong> Microsoft 365</p>
+                  <p><strong>Interpersonal:</strong> Communication, Team Collaboration, Conflict Resolution, Time Management, Task Prioritization, Adaptability, Reliability</p>
+                </div>
+              </section>
+
+              <!-- Honors & Certifications -->
+              <section class="res-sec">
+                <h2 class="res-sec-title">HONORS, AWARDS & CERTIFICATIONS</h2>
+                <ul class="res-list">
+                  <li>Dean’s List Award, 2021–2022 & 2026</li>
+                  <li>Certificate of Course Completion: Cisco Networking Academy</li>
+                  <li>Certificate of Course Completion: Integrated Business Processing Using SAP</li>
+                </ul>
+              </section>
+
+              <!-- Reference -->
+              <section class="res-sec">
+                <h2 class="res-sec-title">REFERENCE</h2>
+                <div class="res-block">
+                  <strong>QA Manager (Intern Supervisor)</strong>
+                  <p>Nantha Kumar Valayatham | ENTOMO DIGITAL SDN BHD</p>
+                  <p>Email: <a href="mailto:nantha.k@entomo.co">nantha.k@entomo.co</a> | Phone: +6016-4252427</p>
+                </div>
+              </section>
+
+            </div>
+          </div>
+
+          <!-- Quick Overview Mode -->
+          <div id="resumeQuickView" class="resume-quick-box hidden">
+            <div class="quick-summary-grid">
+              <div class="q-card">
+                <h4><i class="fa-solid fa-graduation-cap text-accent"></i> Qualification</h4>
+                <p><strong>Bachelor of Computer Science (Software Engineering) (Hons)</strong></p>
+                <p>Universiti Malaysia Pahang Al-Sultan Abdullah (UMPSA)</p>
+                <p>Diploma CGPA 3.34 | Degree CGPA 3.14</p>
+              </div>
+
+              <div class="q-card">
+                <h4><i class="fa-solid fa-vial text-accent"></i> Key Internship</h4>
+                <p><strong>SQA Intern @ ENTOMO DIGITAL SDN BHD</strong></p>
+                <p>24-week placement testing digital health systems via Selenium automation, Jira defect tracking, UAT, and Agile Scrum.</p>
+              </div>
+
+              <div class="q-card">
+                <h4><i class="fa-solid fa-code text-accent"></i> Tech Stack</h4>
+                <p>JavaScript, React, Node.js, C, Java, SQL, MySQL, SQLite, Laravel, Git, Weka ML Tools, Figma.</p>
+              </div>
+
+              <div class="q-card">
+                <h4><i class="fa-solid fa-paper-plane text-accent"></i> Supervisor Contact</h4>
+                <p><strong>Nantha Kumar Valayatham</strong> (QA Manager)</p>
+                <p>nantha.k@entomo.co | +6016-4252427</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Connect Section -->
+    <section id="contact" class="section-padding bg-alt">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-eyebrow"><i class="fa-solid fa-envelope-open-text"></i> Get In Touch</span>
+          <h2 class="section-title">Let's Connect</h2>
+          <p class="section-desc">I am actively seeking software engineering and quality assurance opportunities.</p>
+        </div>
+
+        <div class="contact-box glass text-center">
+          <h3>Ready to start a conversation?</h3>
+          <p>Feel free to reach out via email or phone for career opportunities, projects, or questions.</p>
+
+          <div class="contact-buttons">
+            <a href="mailto:qrratulaindmia@gmail.com" class="btn btn-primary btn-lg">
+              <i class="fa-solid fa-paper-plane"></i> Send Email (qrratulaindmia@gmail.com)
+            </a>
+            <a href="tel:+60125279500" class="btn btn-glass btn-lg">
+              <i class="fa-solid fa-phone"></i> Call +6012-5279500
+            </a>
+          </div>
+
+          <div class="ref-callout margin-top-lg">
+            <div class="ref-avatar"><i class="fa-solid fa-user-tie"></i></div>
+            <div class="ref-info">
+              <strong>Internship Supervisor Reference</strong>
+              <p>Nantha Kumar Valayatham — QA Manager, ENTOMO DIGITAL SDN BHD</p>
+              <p>Email: <a href="mailto:nantha.k@entomo.co">nantha.k@entomo.co</a> | Tel: +6016-4252427</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container text-center">
+      <p>&copy; 2026 Qurratul Ain Damia Binti Muhamad Amran. All rights reserved.</p>
+      <p class="subtext">Bachelor of Computer Science (Software Engineering) (Hons) | UMPSA</p>
+    </div>
+  </footer>
+
+  <!-- Full Resume Modal Window -->
+  <div id="resumeModal" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="resumeModalTitle">
+    <div class="modal-content glass">
+      <div class="modal-header">
+        <h3 id="resumeModalTitle"><i class="fa-solid fa-file-lines text-accent"></i> Qurratul Ain Damia — Full Resume</h3>
+        <div class="modal-actions">
+          <button class="btn btn-primary btn-sm" onclick="window.print()"><i class="fa-solid fa-print"></i> Print</button>
+          <button class="close-modal-btn" onclick="closeResumeModal()" aria-label="Close modal">&times;</button>
+        </div>
+      </div>
+      <div class="modal-body">
+        <div class="res-paper modal-paper">
+          <header class="res-header">
+            <img src="assets/avatar.jpg" alt="Qurratul Ain Damia Photo" class="res-header-photo">
+            <div class="res-header-info">
+              <h1 class="res-name">QURRATUL AIN DAMIA BINTI MUHAMAD AMRAN</h1>
+              <p class="res-contact-line">+6012-5279500 | qrratulaindmia@gmail.com | Nilai, Negeri Sembilan</p>
+              <div class="res-degree-tag">BACHELOR OF COMPUTER SCIENCE (SOFTWARE ENGINEERING) (HONS)</div>
+            </div>
+          </header>
+          <hr class="res-divider">
+          <section class="res-sec">
+            <h2 class="res-sec-title">SUMMARY</h2>
+            <p>Fresh graduate in Computer Science (Software Engineering) with hands-on industry experience from a 24-week industrial training placement, where I contributed to software testing, technical documentation, and Agile/Scrum-based delivery on government-linked digital health systems. Strong foundation in full-stack development (React, Node.js, SQL), C, Java, and OOP concepts.</p>
+          </section>
+          <section class="res-sec">
+            <h2 class="res-sec-title">EDUCATION</h2>
+            <p><strong>Bachelor of Computer Science (Software Engineering) with Honours</strong> | UMPSA (2023 - Present) — CGPA 3.14</p>
+            <p><strong>Diploma in Computer Science</strong> | UMPSA (2021 - 2023) — CGPA 3.34</p>
+          </section>
+          <section class="res-sec">
+            <h2 class="res-sec-title">WORK EXPERIENCE</h2>
+            <p><strong>Software Quality Assurance Intern</strong> | ENTOMO DIGITAL SDN BHD (March - August 2026)</p>
+            <p>• Manual & UAT testing, Selenium automation, Jira defect tracking, Agile Scrum ceremonies.</p>
+            <p><strong>Digital Marketing & Graphic Designer Intern</strong> | ITHINKTECH SDN BHD (March - August 2023)</p>
+            <p>• Digital campaigns, Google Analytics, visual asset design in Figma/Canva.</p>
+          </section>
+          <section class="res-sec">
+            <h2 class="res-sec-title">PROJECTS</h2>
+            <p><strong>Final Year Project: Predicting Banking Scam Awareness Among Government Employees Using Classification Techniques</strong></p>
+            <p>• Weka Machine Learning tools (Random Forest, Random Tree, REPTree classification).</p>
+          </section>
+          <section class="res-sec">
+            <h2 class="res-sec-title">SKILLS</h2>
+            <p>C, Java, JavaScript, React, Node.js, SQL, MySQL, SQLite, Laravel, Git, Selenium, Jira, Weka, Figma, Canva.</p>
+          </section>
+          <section class="res-sec">
+            <h2 class="res-sec-title">REFERENCE</h2>
+            <p>Nantha Kumar Valayatham (QA Manager, ENTOMO DIGITAL SDN BHD) — nantha.k@entomo.co | +6016-4252427</p>
+          </section>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Project Deep-Dive Modal Window -->
+  <div id="projectModal" class="modal-overlay hidden" role="dialog" aria-modal="true">
+    <div class="modal-content glass modal-large">
+      <div class="modal-header">
+        <h3><i class="fa-solid fa-flask text-accent"></i> Final Year Project II — Empirical Research & Model Results</h3>
+        <button class="close-modal-btn" onclick="closeProjectModal()">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div class="modal-poster-preview" onclick="openPosterLightbox()">
+          <img src="assets/fy_poster.png" alt="BCC3024 Final Year Project Poster" class="modal-img poster-click">
+          <span class="click-hint"><i class="fa-solid fa-expand"></i> Click Poster to View Full Screen</span>
+        </div>
+
+        <h3 class="margin-top-md">PREDICTING BANKING SCAM AWARENESS AMONG GOVERNMENT EMPLOYEES USING CLASSIFICATION TECHNIQUES</h3>
+        <p class="text-muted">
+          <strong>Course:</strong> BCC3024 Undergraduate Project II | <strong>Supervisor:</strong> Ts. Dr. Nabilah Filzah Binti Mohd Radzuan | <strong>Student ID:</strong> CB23125
+        </p>
+
+        <hr class="res-divider margin-top-md">
+
+        <h4 class="h4-title"><i class="fa-solid fa-bullseye text-accent"></i> Research Objectives & Questions</h4>
+        <ul class="bullet-list">
+          <li><strong>Knowledge & Factor Analysis:</strong> Investigate government employees' awareness level regarding banking scams and financial cybersecurity risks.</li>
+          <li><strong>Pattern Mining:</strong> Analyze demographic and behavioral patterns associated with scam recognition across 10 government agencies (400 participants).</li>
+          <li><strong>Predictive Modeling:</strong> Train and compare data mining classification models in <strong>WEKA Tools</strong> to predict scam awareness and inform national awareness campaigns.</li>
+        </ul>
+
+        <h4 class="h4-title margin-top-md"><i class="fa-solid fa-chart-column text-accent"></i> Model Classification Performance Results</h4>
+        <div class="table-responsive margin-top-sm">
+          <table class="results-table">
+            <thead>
+              <tr>
+                <th>Performance Metric</th>
+                <th class="highlight-col"><i class="fa-solid fa-crown text-gold"></i> Random Forest</th>
+                <th>Random Tree</th>
+                <th>REPTree</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Correlation Coefficient</td>
+                <td class="highlight-val">0.5672</td>
+                <td>0.2059</td>
+                <td>-0.0043</td>
+              </tr>
+              <tr>
+                <td>Mean Absolute Error (MAE)</td>
+                <td class="highlight-val best-val">0.0342 (Lowest)</td>
+                <td>0.0350</td>
+                <td>0.0418</td>
+              </tr>
+              <tr>
+                <td>Root Mean Squared Error (RMSE)</td>
+                <td class="highlight-val">0.1298</td>
+                <td>0.1871</td>
+                <td>0.1596</td>
+              </tr>
+              <tr>
+                <td>Relative Absolute Error (RAE)</td>
+                <td class="highlight-val">70.0966%</td>
+                <td>71.6316%</td>
+                <td>85.5142%</td>
+              </tr>
+              <tr>
+                <td>Root Relative Squared Error (RRSE)</td>
+                <td class="highlight-val">82.9662%</td>
+                <td>119.5417%</td>
+                <td>101.9597%</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="conclusion-box margin-top-md">
+          <i class="fa-solid fa-circle-check text-success icon-lg"></i>
+          <div>
+            <strong>Key Research Conclusion:</strong>
+            <p><strong>Random Forest</strong> was proved to be the optimal classification model for predicting banking scam awareness among government employees in Malaysia, achieving the lowest Mean Absolute Error of <strong>0.0342</strong>.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Full-Screen Poster Lightbox Modal -->
+  <div id="posterLightbox" class="modal-overlay hidden" role="dialog" aria-modal="true">
+    <div class="lightbox-content">
+      <button class="lightbox-close-btn" onclick="closePosterLightbox()">&times;</button>
+      <img src="assets/fy_poster.png" alt="BCC3024 Final Year Project High-Res Poster" class="lightbox-img">
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
